@@ -1,0 +1,20 @@
+.dashboard-container {
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%; // kế thừa từ #root
+  width: 100%;
+}
+
+  .dashboard-body {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+
+    .main-content {
+      flex: 1;
+      padding: 1rem;
+      overflow-y: auto;
+    }
+  }
+}

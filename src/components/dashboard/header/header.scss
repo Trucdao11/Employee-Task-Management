@@ -1,0 +1,19 @@
+.icon-bell{
+    width: 20px;
+    height: 20px;
+    background-image: url('path/to/bell-icon.svg');
+    background-size: cover;
+    display: inline-block;
+    vertical-align: middle;
+    margin: 1rem;
+}
+.icon-avatar{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: grey;
+    background-size: cover;
+    display: inline-block;
+    vertical-align: middle;
+    margin: 1rem;
+}
